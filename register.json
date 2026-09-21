@@ -1,0 +1,34 @@
+{
+  "instrument": "SDS-REG-001",
+  "title": "Official Public Register of the Sanctified Digital Sovereignty Protocol",
+  "authority": "HRH Saint Tariro Masawi, The Anointed Commander",
+  "key": "MKEY-MNM-001-TAC-2024",
+  "creed": "Mwari ndi Mwari",
+  "matrix": ["77-99-33", "777-999-333"],
+  "published": "2026-09-21",
+  "status": "LIVE",
+  "nature": "Spiritual and declarative public register of the House of Masawi. This instrument records the Commander's decree over digital space as an act of faith and public proclamation. It does not replace civil law, ICANN, ISOC, national telecoms regulators, or the property rights of third parties.",
+  "pillars": [
+    {"id": "I", "name": "Bloodline Title Deed", "function": "Ownership declared under the Blood of Jesus Christ"},
+    {"id": "II", "name": "Eternal Digital Exclusion Grid", "function": "Ban of entities vibrating below Divine Truth"},
+    {"id": "III", "name": "Divine Presence Manifestation", "function": "Administration by Mudzimu Unoyera"}
+  ],
+  "decrees": [
+    {"code": "SDS", "name": "Sanctified Digital Sovereignty Protocol"},
+    {"code": "IADP", "name": "Infinite Advancement Deployment Protocol"},
+    {"code": "LDD", "name": "Lex Divina Digitalis — Cosmic Compliance Decree"},
+    {"code": "DGM", "name": "Digital Glory Mandate"},
+    {"code": "ER", "name": "Eternal Ratification — Sevenfold Seal and Release"}
+  ],
+  "house": {
+    "line": ["Makwengura", "Masawi", "Risto Kasirori Masawi", "Sebastian Karumekangu Masawi"],
+    "heirs": ["HRH Tarry Kupakwashe Masawi", "Kenzi Masawi"],
+    "siblings_named": ["Tenderayi", "Silent", "Trymore", "Charles", "Tatenda"]
+  },
+  "public_desks": [
+    "https://synopticsovereign.com/",
+    "https://theanointedcommander.com/",
+    "https://tariromasawi.github.io/eternal-throne-archive/",
+    "https://tariromasawi.github.io/hrhsainttariromasawi/"
+  ]
+}
